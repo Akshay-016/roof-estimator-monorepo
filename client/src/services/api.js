@@ -1,5 +1,4 @@
-const API_BASE_URL = "http://localhost:5000/api";
-
+const API_BASE_URL = "https://roof-estimator-monorepo-b0mf.onrender.com/api";
 // Public estimator configuration
 export const getConfig = async () => {
   try {
